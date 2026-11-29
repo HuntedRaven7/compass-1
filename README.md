@@ -109,6 +109,11 @@ flatpak remote-add --if-not-exists tuna-os https://tunaos.org/flatpak/tuna-os.fl
 flatpak install tuna-os org.tunaos.compass
 ```
 
+TunaOS images install Compass for you on the Wayland desktops (GNOME, KDE, COSMIC, niri and
+Tuna Desktop; not XFCE or Pantheon, which start X11 sessions), from this remote, on the first
+start with a network. The declaration is `[flatpak_preinstall]` in
+[tuna-os/tunaOS](https://github.com/tuna-os/tunaOS).
+
 The runtime, `org.freedesktop.Platform//26.08`, comes from Flathub. Add Flathub too if you have
 not already:
 
